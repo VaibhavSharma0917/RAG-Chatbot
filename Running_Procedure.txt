@@ -1,0 +1,12 @@
+venv\Scripts\activate
+streamlit run streamlit_app.py
+
+
+python -m venv venv
+
+venv\Scripts\activate
+
+pip install streamlit pypdf google-generativeai sentence-transformers langchain-text-splitters langchain-huggingface langchain-chroma langchain-core
+
+
+streamlit run streamlit_app.py
